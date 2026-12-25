@@ -12,6 +12,12 @@ import streamlit as st
 from imutils import face_utils
 from scipy.spatial import distance as dist
 from streamlit_webrtc import VideoProcessorBase, WebRtcMode, webrtc_streamer
+# Free Cloudflare STUN Server
+RTC_CONFIGURATION = {
+    "iceServers": [
+        {"urls": ["stun:stun.cloudflare.com:3478"]}
+    ]
+}
 
 
 # Keep app.py, alaram.mp3, and the landmark model in the same folder.
