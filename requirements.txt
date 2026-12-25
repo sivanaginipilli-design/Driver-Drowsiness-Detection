@@ -1,8 +1,9 @@
 streamlit
-streamlit-webrtc
 opencv-python-headless
-dlib-bin
-numpy
-scipy
-imutils
+dlib-bin==19.24.6
 gdown
+imutils
+scipy
+streamlit-webrtc
+av
+requests
