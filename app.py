@@ -242,9 +242,9 @@ except Exception as exc:
 ctx = webrtc_streamer(
     key="drowsiness-detection",
     mode=WebRtcMode.SENDRECV,
+    rtc_configuration=RTC_CONFIGURATION,
     video_processor_factory=DrowsinessProcessor,
     media_stream_constraints={"video": True, "audio": False},
-    rtc_configuration={"iceServers": ice_servers},
     async_processing=True,
 )
 
