@@ -1,0 +1,8 @@
+streamlit
+streamlit-webrtc
+opencv-python-headless
+dlib-bin
+numpy
+scipy
+imutils
+gdown
