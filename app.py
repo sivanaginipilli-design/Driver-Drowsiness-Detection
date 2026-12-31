@@ -3,16 +3,6 @@ import threading
 from pathlib import Path
 import gdown
 
-MODEL_PATH = "shape_predictor_68_face_landmarks.dat"
-
-if not os.path.exists(MODEL_PATH):
-    url = "https://drive.google.com/uc?id=1EztLbBnsRjqnhS5zJuJi-8ggERnLNUD2"
-
-    gdown.download(url, MODEL_PATH, quiet=False)
-
-print("Model file ready!")
-
-
 import av
 import cv2
 import dlib
@@ -44,7 +34,7 @@ def calculate_ear(eye):
 def load_face_models():
     """Load dlib's face detector and 68-point landmark predictor."""
     if not PREDICTOR_PATH.exists():
-        file_id = "1Ftih_JTHoNA3LCwQ2qTvRg9XlCta0nT7"
+        file_id ="1EztLbBnsRjqnhS5zJuJi-8ggERnLNUD2"
         downloaded = gdown.download(
             id=file_id,
             output=str(PREDICTOR_PATH),
