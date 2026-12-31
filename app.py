@@ -1,6 +1,16 @@
 import os
 import threading
 from pathlib import Path
+import gdown
+
+MODEL_PATH = "shape_predictor_68_face_landmarks.dat"
+
+if not os.path.exists(MODEL_PATH):
+    url = "https://drive.google.com/uc?id=1EztLbBnsRjqnhS5zJuJi-8ggERnLNUD2"
+
+    gdown.download(url, MODEL_PATH, quiet=False)
+
+print("Model file ready!")
 
 
 import av
