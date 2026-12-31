@@ -34,13 +34,16 @@ def calculate_ear(eye):
 def load_face_models():
     """Load dlib's face detector and 68-point landmark predictor."""
     if not PREDICTOR_PATH.exists():
-        file_id ="1EztLbBnsRjqnhS5zJuJi-8ggERnLNUD2"
-        downloaded = gdown.download(
-            id=file_id,
-            output=str(PREDICTOR_PATH),
-            quiet=False,
-            fuzzy=True,
-        )
+        file_id = "1EztLbBnsRjqnhS5zJuJi-8ggERnLNUD2"
+
+    url = f"https://drive.google.com/uc?id={file_id}"
+
+    downloaded = gdown.download(
+    url=url,
+    output=str(PREDICTOR_PATH),
+    quiet=False
+)
+        
 
         if not downloaded or not PREDICTOR_PATH.exists():
             raise RuntimeError(
